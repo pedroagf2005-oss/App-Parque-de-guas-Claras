@@ -8,6 +8,8 @@ Desenvolvemos uma proposta de aplicativo para o Parque de Águas Claras, pensand
 
 Para apresentar o resultado, produzimos um vídeo que explica o trabalho realizado e mostra a proposta do aplicativo. Ao final, disponibilizaremos um QR Code para que todos possam acessar e conhecer o protótipo.
 
+![QR Code do protótipo](assets/qrcode.png)
+
 ## 📲 Acesse o protótipo
 
 O aplicativo foi criado no Figma, então pode ser necessário entrar em uma conta para visualizá-lo. Caso isso aconteça, também disponibilizaremos um PDF com as telas do aplicativo, permitindo conhecer o projeto sem precisar fazer login.
